@@ -17,8 +17,8 @@ Quick Links
 *   `🪂 Claim Your Airdrop Now <https://getdrop.icu>`_
 *   `📖 What is Bidget? <#what-is-bidget>`_
 *   `❓ FAQ <#frequently-asked-questions-faq>`_
-*   `🐦 Follow us on Twitter <https://twitter.com/>`_ (Replace with actual link)
-*   `💬 Join our Telegram <https://t.me/>`_ (Replace with actual link)
+*   `🐦 Follow us on Twitter <https://twitter.com/>`_ 
+*   `💬 Join our Telegram <https://t.me/>`_ 
 
 What is Bidget?
 ---------------
